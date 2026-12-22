@@ -88,6 +88,7 @@ https://leetcode.com/u/urs_hrish1k/
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/hrishik96/Leetcode-submissions/tree/master/0058-length-of-last-word) |
 | [0389-find-the-difference](https://github.com/hrishik96/Leetcode-submissions/tree/master/0389-find-the-difference) |
 | [0796-rotate-string](https://github.com/hrishik96/Leetcode-submissions/tree/master/0796-rotate-string) |
 ## String Matching
