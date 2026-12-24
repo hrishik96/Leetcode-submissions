@@ -37,6 +37,7 @@ https://leetcode.com/u/urs_hrish1k/
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/hrishik96/Leetcode-submissions/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/hrishik96/Leetcode-submissions/tree/master/0319-bulb-switcher) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/hrishik96/Leetcode-submissions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hrishik96/Leetcode-submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3870-count-commas-in-range](https://github.com/hrishik96/Leetcode-submissions/tree/master/3870-count-commas-in-range) |
@@ -153,4 +154,8 @@ https://leetcode.com/u/urs_hrish1k/
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/hrishik96/Leetcode-submissions/tree/master/0036-valid-sudoku) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/hrishik96/Leetcode-submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
